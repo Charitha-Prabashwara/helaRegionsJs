@@ -1,3 +1,4 @@
+// eslint.config.js (modern ESLint)
 import js from '@eslint/js';
 import importPlugin from 'eslint-plugin-import';
 import prettier from 'eslint-config-prettier';
@@ -7,6 +8,7 @@ export default [
   prettier,
   {
     files: ['**/*.js', '**/*.mjs'],
+    ignores: ['dist/**', 'node_modules/**', 'coverage/**'],
     languageOptions: {
       ecmaVersion: 'latest',
       sourceType: 'module',
