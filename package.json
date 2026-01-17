@@ -1,0 +1,47 @@
+{
+  "name": "helaregionsjs",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Charitha-Prabashwara/helaRegionsJs#readme",
+  "bugs": {
+    "url": "https://github.com/Charitha-Prabashwara/helaRegionsJs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Charitha-Prabashwara/helaRegionsJs.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "build": "tsup",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@jest/globals": "^30.2.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "husky": "^9.1.7",
+    "jest": "^30.2.0",
+    "prettier": "^3.8.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.9.3"
+  }
+}
